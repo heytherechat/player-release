@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Creature Player - Beta
 // @namespace    http://tampermonkey.net/
-// @version      21
+// @version      22
 // @description  Best way to watch creature kino.
 // @author       heytherechat
 // @downloadURL  https://github.com/heytherechat/player-release/raw/refs/heads/main/creaturePlayer-Release.user.js
@@ -24,6 +24,7 @@
 // @grant        GM_xmlhttpRequest
 // @grant        GM_getValue
 // @grant        GM_setValue
+// @grant        GM_openInTab
 // @grant        unsafeWindow
 // @connect      kick.com
 // @connect      *.kick.com
